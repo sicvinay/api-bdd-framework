@@ -44,3 +44,16 @@ for repo in data:
 
 print("All validations passed")
 
+print("###############################################################################")
+
+created_dates = []
+
+for repo in data:
+    created_dates.append(repo["created_at"])
+
+
+print(created_dates)
+
+assert created_dates == sorted(created_dates, reverse = True)
+
+print("Sorting validation passed")
